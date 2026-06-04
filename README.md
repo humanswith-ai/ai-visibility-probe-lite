@@ -149,6 +149,15 @@ Answer-Engine / Generative-Engine Optimization: getting AI search (ChatGPT, Perp
 Google AI Overviews) to *mention and cite* you — via brand-free discoverability, clear answers, named
 entities, sourced numbers, and citable owned pages.
 
+## Part of the free Humanswith.ai suite
+
+Three open-source agents (MIT, zero-key) that mirror the loop of the hosted
+[Humanswith.ai Workspace](https://humanswith.ai/platform/):
+
+- **Measure** — **ai-visibility-probe-lite** (this repo): where do AI engines ignore you?
+- **Produce + Publish** — [contentos-agent-lite](https://github.com/humanswith-ai/contentos-agent-lite): write from a process, not a prompt — incl. gate 08, publish & distribute.
+- **Optimize** — [aeo-site-audit-lite](https://github.com/humanswith-ai/aeo-site-audit-lite): is your page Fetchable, Chosen, and Extractable?
+
 ## Contributing & license
 
 Issues and PRs welcome. MIT — [LICENSE](LICENSE). Security: [SECURITY.md](SECURITY.md) ·
