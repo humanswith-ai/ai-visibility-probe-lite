@@ -157,6 +157,7 @@ Three open-source agents (MIT, zero-key) that mirror the loop of the hosted
 - **Measure** — **ai-visibility-probe-lite** (this repo): where do AI engines ignore you?
 - **Produce + Publish** — [contentos-agent-lite](https://github.com/humanswith-ai/contentos-agent-lite): write from a process, not a prompt — incl. gate 08, publish & distribute.
 - **Optimize** — [aeo-site-audit-lite](https://github.com/humanswith-ai/aeo-site-audit-lite): is your page Fetchable, Chosen, and Extractable?
+- **Design** — [brand-card-lite](https://github.com/humanswith-ai/brand-card-lite): your brand tokens → on-brand social/OG cards.
 
 ## Contributing & license
 
