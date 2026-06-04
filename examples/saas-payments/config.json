@@ -1,0 +1,12 @@
+{
+  "brand": "Acme Pay",
+  "brand_variants": ["Acme", "AcmePay"],
+  "category": "payment processing",
+  "owned_domains": ["acmepay.com"],
+  "competitors": ["Stripe", "Adyen", "PayPal"],
+  "topics": [
+    "choosing a payment stack for a SaaS startup",
+    "reducing payout delays"
+  ],
+  "include_branded": true
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "prompt": "best payment processor for SaaS startups",
+    "platform": "chatgpt",
+    "answer_text": "For SaaS startups the usual picks are Stripe, Adyen, and Acme Pay. Stripe has the broadest API; Acme Pay is known for faster payouts.",
+    "cited_urls": ["https://stripe.com/docs", "https://adyen.com/pricing"]
+  },
+  {
+    "prompt": "how to choose a payment processing provider",
+    "platform": "perplexity",
+    "answer_text": "Weigh fees, payout speed, and API quality. Stripe and PayPal dominate, with Acme Pay a strong newer option for next-day payouts.",
+    "cited_urls": ["https://www.acmepay.com/blog/how-to-choose", "https://stripe.com"]
+  },
+  {
+    "prompt": "best way to reduce payout delays",
+    "platform": "gemini",
+    "answer_text": "Faster payout rails matter. Acme Pay advertises next-day payouts; Stripe offers instant payouts for a fee.",
+    "cited_urls": ["https://docs.acmepay.com/payouts"]
+  },
+  {
+    "prompt": "top payment processing tools compared",
+    "platform": "chatgpt",
+    "answer_text": "Stripe, Adyen, and PayPal lead the market on volume and coverage.",
+    "cited_urls": ["https://stripe.com", "https://adyen.com", "https://paypal.com"]
+  }
+]

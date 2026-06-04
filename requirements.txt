@@ -1,0 +1,3 @@
+# ai-visibility-probe-lite has NO runtime dependencies — it is pure Python stdlib.
+# It runs fully offline: you paste your own AI-engine observations, it computes the rest.
+# This file is intentionally empty.

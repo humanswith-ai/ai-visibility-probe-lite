@@ -1,0 +1,45 @@
+[
+  {
+    "url": "https://acmepay.com/best-payment-processor-saas",
+    "prompt": "best payment processor for SaaS startups",
+    "citable": "yes",
+    "score": 5,
+    "signals": {
+      "has_direct_answer": true,
+      "has_named_entities": true,
+      "has_sourced_number": true,
+      "matches_prompt_intent": true,
+      "has_structure": true
+    },
+    "why": [
+      "has direct answer",
+      "has named entities",
+      "has sourced number",
+      "has matches prompt intent",
+      "has structure"
+    ],
+    "missing": []
+  },
+  {
+    "url": "https://acmepay.com/about",
+    "prompt": "how to reduce payout delays",
+    "citable": "maybe",
+    "score": 2,
+    "signals": {
+      "has_direct_answer": true,
+      "has_named_entities": true,
+      "has_sourced_number": false,
+      "matches_prompt_intent": false,
+      "has_structure": false
+    },
+    "why": [
+      "has direct answer",
+      "has named entities"
+    ],
+    "missing": [
+      "Add at least one sourced number — a stat with a date or a link.",
+      "Re-focus the page on the prompt's actual topic; it reads off-topic.",
+      "Add structure: a list, a table, or question-style headings."
+    ]
+  }
+]

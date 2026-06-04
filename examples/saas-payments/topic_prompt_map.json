@@ -1,0 +1,160 @@
+{
+  "category": "payment processing",
+  "brand": "Acme Pay",
+  "topics": [
+    {
+      "topic": "choosing a payment stack for a SaaS startup",
+      "prompts": [
+        {
+          "prompt": "best payment processing for startups",
+          "tags": [
+            "discovery",
+            "category"
+          ],
+          "mode": "unbranded"
+        },
+        {
+          "prompt": "how to choose a payment processing provider",
+          "tags": [
+            "how-to",
+            "discovery"
+          ],
+          "mode": "unbranded"
+        },
+        {
+          "prompt": "what is the best payment processing in 2026",
+          "tags": [
+            "discovery",
+            "category"
+          ],
+          "mode": "unbranded"
+        },
+        {
+          "prompt": "top payment processing tools compared",
+          "tags": [
+            "comparison",
+            "discovery"
+          ],
+          "mode": "unbranded"
+        },
+        {
+          "prompt": "how do I approach choosing a payment stack for a SaaS startup",
+          "tags": [
+            "how-to",
+            "problem"
+          ],
+          "mode": "unbranded"
+        },
+        {
+          "prompt": "what matters most when choosing a payment stack for a SaaS startup",
+          "tags": [
+            "discovery",
+            "problem"
+          ],
+          "mode": "unbranded"
+        },
+        {
+          "prompt": "best way to handle choosing a payment stack for a SaaS startup",
+          "tags": [
+            "how-to",
+            "comparison"
+          ],
+          "mode": "unbranded"
+        },
+        {
+          "prompt": "is Acme Pay good for choosing a payment stack for a SaaS startup",
+          "tags": [
+            "branded",
+            "sentiment"
+          ],
+          "mode": "branded"
+        },
+        {
+          "prompt": "Acme Pay vs alternatives for choosing a payment stack for a SaaS startup",
+          "tags": [
+            "branded",
+            "comparison"
+          ],
+          "mode": "branded"
+        }
+      ]
+    },
+    {
+      "topic": "reducing payout delays",
+      "prompts": [
+        {
+          "prompt": "best payment processing for startups",
+          "tags": [
+            "discovery",
+            "category"
+          ],
+          "mode": "unbranded"
+        },
+        {
+          "prompt": "how to choose a payment processing provider",
+          "tags": [
+            "how-to",
+            "discovery"
+          ],
+          "mode": "unbranded"
+        },
+        {
+          "prompt": "what is the best payment processing in 2026",
+          "tags": [
+            "discovery",
+            "category"
+          ],
+          "mode": "unbranded"
+        },
+        {
+          "prompt": "top payment processing tools compared",
+          "tags": [
+            "comparison",
+            "discovery"
+          ],
+          "mode": "unbranded"
+        },
+        {
+          "prompt": "how do I approach reducing payout delays",
+          "tags": [
+            "how-to",
+            "problem"
+          ],
+          "mode": "unbranded"
+        },
+        {
+          "prompt": "what matters most when reducing payout delays",
+          "tags": [
+            "discovery",
+            "problem"
+          ],
+          "mode": "unbranded"
+        },
+        {
+          "prompt": "best way to handle reducing payout delays",
+          "tags": [
+            "how-to",
+            "comparison"
+          ],
+          "mode": "unbranded"
+        },
+        {
+          "prompt": "is Acme Pay good for reducing payout delays",
+          "tags": [
+            "branded",
+            "sentiment"
+          ],
+          "mode": "branded"
+        },
+        {
+          "prompt": "Acme Pay vs alternatives for reducing payout delays",
+          "tags": [
+            "branded",
+            "comparison"
+          ],
+          "mode": "branded"
+        }
+      ]
+    }
+  ]
+}

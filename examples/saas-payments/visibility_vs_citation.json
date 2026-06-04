@@ -1,0 +1,77 @@
+{
+  "brand": "Acme Pay",
+  "owned_domains": [
+    "acmepay.com"
+  ],
+  "competitors": [
+    "Stripe",
+    "Adyen",
+    "PayPal"
+  ],
+  "rows": [
+    {
+      "prompt": "best payment processor for SaaS startups",
+      "platform": "chatgpt",
+      "brand_mentioned": true,
+      "owned_url_cited": false,
+      "owned_urls_cited": [],
+      "competitor_mentioned": {
+        "Stripe": true,
+        "Adyen": true,
+        "PayPal": false
+      }
+    },
+    {
+      "prompt": "how to choose a payment processing provider",
+      "platform": "perplexity",
+      "brand_mentioned": true,
+      "owned_url_cited": true,
+      "owned_urls_cited": [
+        "https://www.acmepay.com/blog/how-to-choose"
+      ],
+      "competitor_mentioned": {
+        "Stripe": true,
+        "Adyen": false,
+        "PayPal": true
+      }
+    },
+    {
+      "prompt": "best way to reduce payout delays",
+      "platform": "gemini",
+      "brand_mentioned": true,
+      "owned_url_cited": true,
+      "owned_urls_cited": [
+        "https://docs.acmepay.com/payouts"
+      ],
+      "competitor_mentioned": {
+        "Stripe": true,
+        "Adyen": false,
+        "PayPal": false
+      }
+    },
+    {
+      "prompt": "top payment processing tools compared",
+      "platform": "chatgpt",
+      "brand_mentioned": false,
+      "owned_url_cited": false,
+      "owned_urls_cited": [],
+      "competitor_mentioned": {
+        "Stripe": true,
+        "Adyen": true,
+        "PayPal": true
+      }
+    }
+  ],
+  "aggregate": {
+    "n_prompts": 4,
+    "mention_share": 0.75,
+    "citation_share": 0.5,
+    "brand_mentions": 3,
+    "owned_citations": 2,
+    "competitor_mention_share": {
+      "Stripe": 1.0,
+      "Adyen": 0.5,
+      "PayPal": 0.5
+    }
+  }
+}

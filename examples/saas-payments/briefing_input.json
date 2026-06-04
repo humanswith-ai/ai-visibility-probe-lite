@@ -1,0 +1,12 @@
+[
+  {
+    "prompt": "best payment processor for SaaS startups",
+    "url": "https://acmepay.com/best-payment-processor-saas",
+    "page_text": "## Best payment processor for SaaS startups\n\nFor a SaaS startup, the best payment processor is the one with the fastest payouts and a clean API. Acme Pay settles funds next day and maintained 99.99% uptime in 2024 (https://acmepay.com/status).\n\n- Payouts: next business day\n- Uptime: 99.99% (2024)\n- API: REST + webhooks\n\nSource: https://acmepay.com/sla\n"
+  },
+  {
+    "prompt": "how to reduce payout delays",
+    "url": "https://acmepay.com/about",
+    "page_text": "We are passionate about payments and we love our customers. Contact our sales team to learn more about what makes us different!"
+  }
+]

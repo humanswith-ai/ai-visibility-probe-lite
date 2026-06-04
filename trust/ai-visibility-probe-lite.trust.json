@@ -1,0 +1,35 @@
+{
+  "name": "ai-visibility-probe-lite",
+  "publisher": "Humanswith.ai",
+  "author": "Gregory Shevchenko",
+  "license": "MIT",
+  "repo": "https://github.com/humanswith-ai/ai-visibility-probe-lite",
+  "network": {
+    "default": "none",
+    "providers_opt_in": [],
+    "trigger": "never — this tool makes no network calls and needs no keys"
+  },
+  "writes": [
+    "<dir>/ai-visibility-config.json (by `init`)",
+    "<dir>/.env.example (by `init`)",
+    "<out>/topic_prompt_map.json , <out>/prompt_fanout.json (by `map`)",
+    "<out>/visibility_vs_citation_report.md , <out>/visibility_vs_citation.json (by `report`)",
+    "<out>/briefing_test_report.md , <out>/briefing_test.json (by `briefing`)"
+  ],
+  "secrets": "none used; none committed; shipped .env.example keys are optional and unused by the lite tool",
+  "sudo": false,
+  "telemetry": false,
+  "runtime_dependencies": [],
+  "install": "git clone; optional: python venv for the dev test suite (no runtime deps)",
+  "forbidden_installer_patterns": [
+    "curl|bash from untrusted host",
+    "sudo",
+    "writes outside the target directory",
+    "transmitting user data or keys",
+    "silently querying a paid API"
+  ],
+  "proof_commands": [
+    "bash scripts/agent-preinstall-check.sh",
+    "pytest -q"
+  ]
+}

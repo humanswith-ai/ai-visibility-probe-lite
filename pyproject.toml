@@ -1,0 +1,15 @@
+[project]
+name = "ai-visibility-probe-lite"
+version = "0.1.0"
+description = "Open-source AI-visibility / AEO probe — measure if AI engines mention and cite you, from your own observations. By Humanswith.ai."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+ai-visibility-probe-lite = "scripts.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["scripts/tests"]
+addopts = "-q"
